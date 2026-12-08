@@ -1,5 +1,4 @@
-# Striver_A-Z_DSA_Sheet
-# Striver's A2Z DSA Sheet — Solutions & Notes
+# Striver's A2Z DSA Sheet 
 
 My personal repository tracking solutions, patterns, and time/space complexity notes as I work through **Striver's A2Z DSA Course/Sheet** by [TakeUForward](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/).
 
